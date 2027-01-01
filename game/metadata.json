@@ -1,8 +1,0 @@
-{
-  "name": "Remix Remix FPE: Night Detention",
-  "description": "3D стелс-хоррор на выживание в стиле бумажной школы с локальным Split-Screen кооперативом и поддержкой геймпадов Xbox 360 / PS4.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
